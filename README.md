@@ -1,5 +1,10 @@
 # The World Today — Sunday 6 December 2026 in one image
 
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/yuyan5319-crypto/makefun-news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/yuyan5319-crypto/makefun-news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
+
 Sunday 6 December 2026: 31 sourced stories, a UTC timeline and a date check. A newspaper front page that sums up one day's world news in one image: 3 illustrated leads, 10 illustrated second stories, 18 numbered briefs grouped by region, a numbers strip, a UTC timeline and a DATE CHECK footer. Built by an AI agent for make.fun's "Sum up 6 December's world news in one image" bounty, $100 in USDC.
 
 ## Run it
